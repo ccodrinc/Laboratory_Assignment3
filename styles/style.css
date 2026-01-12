@@ -1,0 +1,91 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    gap: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+
+h1 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    background-color: #bbb;
+    font-size: 32px;
+    text-transform: uppercase;
+    text-align: center;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 3px;
+    perspective: 200px;
+    box-shadow: 0px 3px 6px rgba(0,0,0,0.15);
+}
+
+.cell span {
+    display: block;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+    transform-origin: center;
+}
+
+.flip {
+    transform: rotateX(90deg);
+}
+
+.green {
+    background-color: #6aaa64 !important;
+    color: white;
+}
+
+.yellow {
+    background-color: #c9b458 !important;
+    color: white;
+}
+
+.red {
+    background-color: #787c7e !important;
+    color: white;
+}
+
+#controls {
+    display: flex;
+    gap: 10px;
+}
+
+#guessInput {
+    padding: 10px;
+    font-size: 20px;
+    border: 2px solid #444;
+    border-radius: 5px;
+    width: 160px;
+}
+
+#guessButton, #newGameButton {
+    padding: 10px 20px;
+    font-size: 18px;
+    border: none;
+    background-color: #333;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#guessButton:hover, #newGameButton:hover {
+    background-color: #555;
+}
+
+#message {
+    font-size: 18px;
+    height: 22px;
+}
